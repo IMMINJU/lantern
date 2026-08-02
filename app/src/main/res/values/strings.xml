@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LANtern</string>
+    <string name="widget_label">Tapo 전구</string>
+    <string name="widget_description">전원과 밝기를 홈 화면에서 조절합니다</string>
+
+    <string name="widget_toggle">전원</string>
+    <string name="widget_off">꺼짐</string>
+    <string name="widget_unreachable">연결 안 됨</string>
+    <string name="widget_step_down">밝기 낮춤</string>
+    <string name="widget_step_up">밝기 높임</string>
+    <string name="widget_open_app">앱 열기</string>
+
+    <string name="brightness_value">%d%%</string>
+
+    <string name="control_brightness">명도</string>
+    <string name="control_presets">내 프리셋</string>
+    <string name="control_tab_white">하얀</string>
+    <string name="control_tab_color">색</string>
+    <string name="control_settings">연결 설정</string>
+
+    <string name="control_subtitle">로컬 연결</string>
+    <string name="control_toggle">전원</string>
+
+    <string name="setup_intro">Tapo 계정으로 로그인하면 전구와 같은 Wi-Fi 안에서 직접 통신합니다. Tapo 앱에서 Me → Third-Party Services → Third-Party Compatibility를 켜두어야 합니다.</string>
+    <string name="setup_email">계정 이메일 또는 휴대폰 번호</string>
+    <string name="setup_password">비밀번호</string>
+    <string name="setup_host">전구 IP 주소</string>
+    <string name="setup_find">전구 찾기</string>
+    <string name="setup_save">확인하고 저장</string>
+    <string name="setup_need_credentials">이메일과 비밀번호를 입력하세요.</string>
+    <string name="setup_need_host">IP 주소를 입력하거나 전구 찾기를 누르세요.</string>
+    <string name="setup_scanning">훑는 중입니다. 이 폰의 주소는 %s 입니다.</string>
+    <string name="setup_not_found">%1$s 대역에서 못 찾았습니다. 80번 포트가 열린 기기는 %2$d대 있었습니다. 0대라면 폰이 전구와 다른 Wi-Fi에 있는 것이고, 여러 대인데 못 찾았다면 계정 정보가 틀린 것입니다.</string>
+    <string name="setup_no_wifi">Wi-Fi에 연결돼 있지 않습니다. 전구와 같은 Wi-Fi에 연결하세요.</string>
+    <string name="setup_testing">연결을 확인하는 중입니다.</string>
+    <string name="setup_test_failed">그 주소의 기기가 이 계정을 받아주지 않습니다. Tapo 앱에 로그인된 계정과 같은지 확인하세요. 휴대폰 번호로 가입했다면 번호를 넣으면 됩니다.</string>
+    <string name="setup_saved">%s 에 연결했습니다. 홈 화면에 위젯을 추가하세요.</string>
+    <string name="setup_note">비밀번호는 저장하지 않습니다. 접속에 필요한 해시만 만들어 기기 안에 보관합니다. 계정은 이메일과 휴대폰 번호 둘 다 되고, 번호는 형식을 알아서 맞춥니다.</string>
+</resources>

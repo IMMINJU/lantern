@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Thick rounded track with a rounded fill and no thumb, matching the Tapo layout. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/slider_track" />
+            <corners android:radius="22dp" />
+        </shape>
+    </item>
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape android:shape="rectangle">
+                <solid android:color="@color/brightness_fill" />
+                <corners android:radius="22dp" />
+            </shape>
+        </clip>
+    </item>
+</layer-list>

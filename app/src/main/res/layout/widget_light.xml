@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Power on the left, the brightness steps pushed to the right, and the empty middle left
+  as the way into the app. The background fill is the brightness readout, so no text.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_background">
+
+    <ProgressBar
+        android:id="@+id/brightness_bar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:max="100"
+        android:progressDrawable="@drawable/widget_fill" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/power"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1.1"
+            android:padding="10dp"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_bulb_off"
+            android:contentDescription="@string/widget_toggle" />
+
+        <!-- Deliberately blank: the whole middle is the tap target for opening the app. -->
+        <ImageButton
+            android:id="@+id/open_app"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="2.2"
+            android:background="@android:color/transparent"
+            android:contentDescription="@string/widget_open_app" />
+
+        <ImageButton
+            android:id="@+id/step_down"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.9"
+            android:padding="15dp"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_minus"
+            android:contentDescription="@string/widget_step_down" />
+
+        <ImageButton
+            android:id="@+id/step_up"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.9"
+            android:padding="15dp"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_plus"
+            android:contentDescription="@string/widget_step_up" />
+    </LinearLayout>
+</FrameLayout>

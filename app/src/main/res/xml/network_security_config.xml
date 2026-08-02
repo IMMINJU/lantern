@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  KLAP runs over plain HTTP on port 80, so cleartext has to be allowed. Scoping this to
+  the LAN is not possible here: domain-config matches hostnames, not address ranges, and
+  the bulb's address is whatever DHCP handed out. The app only ever connects to the
+  address stored during setup.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

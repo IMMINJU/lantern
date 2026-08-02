@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Widget -->
+    <color name="widget_background">#F21C1B1F</color>
+    <color name="widget_text">#FFFFFFFF</color>
+    <color name="brightness_fill">#FFFFC46B</color>
+    <!-- Translucent, so icons stay readable where the fill covers them. -->
+    <color name="widget_fill">#66FFC46B</color>
+    <color name="bulb_on">#FFFFC46B</color>
+    <color name="bulb_off">#80FFFFFF</color>
+
+    <!-- Control screen -->
+    <color name="screen_background">#FF000000</color>
+    <color name="card_background">#FF1C1C1E</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FF8E8E93</color>
+    <color name="accent">#FF3B9EFF</color>
+    <color name="power_off_background">#FF3A3A3C</color>
+    <color name="slider_track">#FF48484A</color>
+</resources>
